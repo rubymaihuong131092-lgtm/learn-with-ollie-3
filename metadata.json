@@ -1,0 +1,8 @@
+{
+  "name": "Learn with Ollie 3 — Unit 1 | S.K.G English Center",
+  "description": "Interactive English learning application for Learn with Ollie 3 (Unit 1: Look What I Can Do!) by TRUNG TÂM NGOẠI NGỮ S.K.G.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
